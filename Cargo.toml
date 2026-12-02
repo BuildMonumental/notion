@@ -22,9 +22,9 @@ default-features = false
 features = ["serde", "clock"]
 
 [dependencies.reqwest]
-version = "0.12"
+version = "0.13"
 default-features = false
-features = ["json", "rustls-tls-native-roots"]
+features = ["json", "rustls"]
 
 [dependencies.tokio]
 version = "1"
